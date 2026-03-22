@@ -1,0 +1,9 @@
+{
+  "name": "baconhead-page",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static landing page for Baconhead",
+  "scripts": {
+    "build": "node -e \"process.exit(0)\""
+  }
+}

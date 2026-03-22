@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>baconhead</title>
+    <meta
+      name="description"
+      content="Open-source Roblox agent: capture the client, learn from your play, plan with vision + CEM, drive keys when AFK."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1 class="title">baconhead</h1>
+      <video
+        class="film"
+        src="media/duders.mov"
+        controls
+        playsinline
+        autoplay
+        muted
+        loop
+      >
+        <a href="media/duders.mov">Download video</a>
+      </video>
+    </header>
+
+    <main class="rest">
+      <p class="lead">
+        Baconhead watches your Roblox client: it learns how you move, scores actions with vision, plans with CEM, and
+        holds WASD when you go AFK — local Python on macOS.
+      </p>
+
+      <section>
+        <h2>The loop</h2>
+        <ol>
+          <li><strong>See the client</strong> — steady FPS from the window or a crop; optional captions sanity-check the frame.</li>
+          <li><strong>Learn your style</strong> — frames + keys train <code>r(s)</code>; avoids ding death screens and voids.</li>
+          <li><strong>Pick the next move</strong> — Scout scores candidate actions; blend with reward and penalties.</li>
+          <li><strong>AFK takeover</strong> — after <code>N</code>s idle, replan on a timer and hold the best key until you return.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Repo map</h2>
+        <ul class="tight">
+          <li><code>capture/</code> — frames in, FPS, crop, optional BLIP</li>
+          <li><code>reward/</code> — collect, train, combine with avoids</li>
+          <li><code>llm_agent/</code> — CEM, Scout parsing, anti-repeat</li>
+          <li><code>policy/</code> — oracles, ViT head, takeover without every-tick vision</li>
+          <li><code>config.yaml</code> — idle, interval, duration, capture + avoids</li>
+          <li><code>tests/</code> — mock Scout; optional real latency with API key</li>
+        </ul>
+      </section>
+
+      <p class="links">
+        <a href="https://github.com/ibrahim-ansari-code/baconhead" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="https://discord.gg/AYyU5JZ4UK" target="_blank" rel="noopener noreferrer">Discord</a>
+      </p>
+
+      <p class="fine">
+        Not affiliated with Roblox Corporation. Source:
+        <a href="https://github.com/ibrahim-ansari-code/baconhead" target="_blank" rel="noopener noreferrer"
+          >ibrahim-ansari-code/baconhead</a
+        >.
+      </p>
+    </main>
+  </body>
+</html>
